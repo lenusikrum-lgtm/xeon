@@ -176,8 +176,8 @@ const buildPresets = [
   },
   {
     id: 'b7', name: 'Сборка №7 (без видеокарты в комплекте, приобретается дополнительно)', img: 'img/case/F3_A_White.jpg', 
-    desc: ['Корпус 1STPLAYER FIREROSE F3-A White (новый)','Материнская плата HUANANZHI X99 F8 ARGB (новая)','Процессор Xeon 2687w v4 12/24 3 ГГц 160W (б/у)','Память DDR4 16 Гб 2400 МГц ×4 (б/у)','NVMe M.2 1 Тб (новый)','Кулер Snowman MT660-V4 ARGB 6 трубок, ARGB 120 мм, TDP 260 (новый)','БП ADATA XPG KYBER 850W (новый)','Услуга сборки + Windows 10','Перед началом сборки необходима небольшая предоплата в размере 3000 рублей'],
-    parts: { mb:8, cpu1:57, ram:58, ramQty:4, cool1:109, stor1:106, stor2:0, gpu:0, psu:92, case:73, win:true }
+    desc: ['Корпус 1STPLAYER FIREROSE F3-A White (новый)','Материнская плата HUANANZHI X99 F8 ARGB (новая)','Процессор Xeon 2687w v4 12/24 3 ГГц 160W (б/у)','Память DDR4 16 Гб 2400 МГц ×4 (б/у)','NVMe M.2 1 Тб (новый)','Кулер Snowman MT660-V4 ARGB 6 трубок, ARGB 120 мм, TDP 260 (новый)','БП 1STPLAYER ACK BRONZE 850W (новый)','Услуга сборки + Windows 10','Перед началом сборки необходима небольшая предоплата в размере 3000 рублей'],
+    parts: { mb:8, cpu1:57, ram:58, ramQty:4, cool1:109, stor1:106, stor2:0, gpu:0, psu:72, case:73, win:true }
   },
   {
     id: 'b8', name: 'Сборка №8 (2 процессора, с видеокартой в комплекте)', img: 'img/case/hspd.jpg', hidden: true,  
