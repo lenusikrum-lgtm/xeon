@@ -59,7 +59,7 @@ const products = [
   { id: 30, name: 'SSD Goldenfir T650 2.5" 256 Гб', hidden: true, category: 'ssd', price: 2400, stock: 0, img:'img/ssd/T650-256GB.jpg', specs: ['Объём: 256 Гб','Интерфейс: SATA III'] },
   { id: 31, name: 'SSD Colorful SL500 2.5" 256 Гб', category: 'ssd', price: 3000, stock: 3, img:'img/ssd/SL500.jpg', specs: ['Объём: 256 Гб','Интерфейс: SATA III'] },
   { id: 100, name: 'SSD Colorful SL500 2.5" 480 Гб', category: 'ssd', price: 5100, stock: 1, img:'img/ssd/SL500.jpg', specs: ['Объём: 480 Гб','Интерфейс: SATA III'] },
-  { id: 101, name: 'SSD Colorful SL500 2.5" 512 Гб', category: 'ssd', price: 5400, stock: 1, img:'img/ssd/SL500.jpg', specs: ['Объём: 512 Гб','Интерфейс: SATA III'] },
+  { id: 101, name: 'SSD Colorful SL500 2.5" 512 Гб', hidden: true, category: 'ssd', price: 5400, stock: 1, img:'img/ssd/SL500.jpg', specs: ['Объём: 512 Гб','Интерфейс: SATA III'] },
   { id: 32, name: 'SSD CUSU C300 2.5" 512 Гб', hidden: true, category: 'ssd', price: 5000, stock: 1, img:'img/ssd/C300.jpg', specs: ['Объём: 512 Гб','Интерфейс: SATA III'] },
   { id: 33, name: 'SSD CUSU C300 2.5" 1 Тб', category: 'ssd', price: 8900, stock: 1, img:'img/ssd/C300.jpg', specs: ['Объём: 1 Тб','Интерфейс: SATA III'] },
   { id: 107, name: 'SSD HUADISK HYS1TB (Q) 2.5" 1 Тб', category: 'ssd', price: 8500, stock: 1, img:'img/ssd/SSD25_HYS1TB(Q).jpg', specs: ['Объём: 1 Тб','Интерфейс: SATA III'] },
