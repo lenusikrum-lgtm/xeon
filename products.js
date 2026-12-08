@@ -216,7 +216,7 @@ const buildPresets = [
     parts: { mb:87, cpu1:98, cpu2:98, ram:20, ramQty:2, cool1:111, cool2:111, stor1:37, stor2:0, gpu:108, psu:72, case:102, win:true }
   },
   {
-    id: 'b18', name: 'Сборка №4 (без видеокарты в комплекте, приобретается дополнительно)', img: 'img/case/F3_A_White.jpg',
+    id: 'b18', name: 'Сборка №4 (без видеокарты в комплекте, приобретается дополнительно)', img: 'img/case/S2_TG.jpg',
     desc: ['Корпус Zalman S2 TG Black (новый)','Материнская плата Machinist MR9A PRO (новая)','Процессор Xeon 2673 v4 20/40 2,3 ГГц 135W (б/у)','Память DDR4 16 Гб 2400 МГц ×2 (б/у)','NVMe M.2 500 Гб (новый)','Кулер LJ IT AJ4 4 трубки, RGB 120 мм, TDP 145 (новый)','БП DEEPCOOL PF700 700W (новый)','Услуга сборки + Windows 10','Перед началом сборки необходима небольшая предоплата в размере 3000 рублей'],
     parts: { mb:89, cpu1:15, ram:58, ramQty:2, cool1:111, stor1:37, stor2:0, gpu:0, psu:41, case:45, win:true }
   },
